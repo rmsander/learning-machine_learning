@@ -58,7 +58,7 @@ mkl-service==2.3.0
 multidict @ file:///tmp/build/80754af9/multidict_1607367738239/work
 nltk @ file:///tmp/build/80754af9/nltk_1592496090529/work
 numpy @ file:///tmp/build/80754af9/numpy_and_numpy_base_1603479632437/work
-oauthlib==3.1.0
+oauthlib==4.0.1
 olefile==0.46
 opt-einsum==3.3.0
 pandas==1.2.3
